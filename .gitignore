@@ -1,0 +1,12 @@
+# Go project 
+# Ignore compiled binaries
+*.exe
+*.out
+*.dll
+
+# Go modules cache
+/go.sum
+
+# IDE/editor settings
+.vscode/
+.idea/
